@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" preserveAspectRatio="xMidYMid slice">
+<defs>
+
+  <linearGradient id="skyx" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8FB7D6"/>
+    <stop offset="52%" stop-color="#DCC49B"/>
+    <stop offset="100%" stop-color="#F6DCB4"/>
+  </linearGradient>
+  <radialGradient id="sunx" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0%" stop-color="#FFE9BC" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#FFE9BC" stop-opacity="0"/>
+  </radialGradient>
+
+  <linearGradient id="lawnx" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7E9A5C"/>
+    <stop offset="45%" stop-color="#5E7C46"/>
+    <stop offset="100%" stop-color="#3F5C31"/>
+  </linearGradient>
+<linearGradient id="deckShade" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#000000" stop-opacity="0.24"/>
+  <stop offset="55%" stop-color="#000000" stop-opacity="0.04"/>
+  <stop offset="100%" stop-color="#000000" stop-opacity="0.20"/>
+</linearGradient>
+<linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#F3D9AE" stop-opacity="0.55"/>
+  <stop offset="100%" stop-color="#F3D9AE" stop-opacity="0.05"/>
+</linearGradient>
+<radialGradient id="vig" cx="0.5" cy="0.45" r="0.78">
+  <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+  <stop offset="100%" stop-color="#0B1410" stop-opacity="0.34"/>
+</radialGradient>
+<pattern id="mesh" width="18" height="18" patternUnits="userSpaceOnUse">
+  <path d="M0 0 L18 18 M18 0 L0 18" stroke="#A7AEAE" stroke-width="2" fill="none" opacity=".85"/>
+</pattern>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#skyx)"/><circle cx="864" cy="234" r="495" fill="url(#sunx)"/><g filter="url(#soft)"><ellipse cx="31.61" cy="77.72" rx="180.53" ry="43.89" fill="#ffffff" opacity="0.17"/><ellipse cx="324.6" cy="96.82" rx="246.14" ry="52.15" fill="#ffffff" opacity="0.19"/><ellipse cx="617.89" cy="195.72" rx="218.51" ry="39.46" fill="#ffffff" opacity="0.14"/><ellipse cx="711.75" cy="166.28" rx="301.17" ry="74.88" fill="#ffffff" opacity="0.23"/></g><path d="M -20 508 L -20 468 Q 27.34 413.1 74.67 465.97 Q 140.58 441.71 206.48 465.34 Q 243.85 441.18 281.22 466.9 Q 337.46 419.68 393.71 465.43 Q 461.63 442.95 529.56 461.33 Q 587.2 435.32 644.85 464.27 Q 702.08 432.65 759.31 466.28 Q 793.01 417.14 826.72 462.1 Q 868.36 427.81 910 462.6 Q 949.09 424.54 988.18 466.93 Q 1028.4 417.76 1068.63 467.81 Q 1134.87 435.81 1201.12 465.07 Q 1257.92 440.74 1314.73 466.83 L 1220 508 Z" fill="#4C6B55" opacity="0.55"/><path d="M -20 544 L -20 504 Q 13.09 486.42 46.18 498.93 Q 97.99 476.57 149.81 501.46 Q 178.86 482.94 207.9 502.37 Q 234.54 462.95 261.18 500.44 Q 300.32 475.75 339.46 500.12 Q 372.19 477.24 404.93 502.14 Q 446 469.26 487.07 498.82 Q 513.46 470.65 539.86 503.25 Q 578.74 480.86 617.61 502.09 Q 647.59 479.49 677.57 499.04 Q 732.48 464.81 787.39 501.33 Q 811.91 472.16 836.43 499.92 Q 866.95 461.62 897.46 502.37 Q 935.06 475.37 972.66 500.45 Q 997.99 463.03 1023.32 502.9 Q 1057.59 454.19 1091.85 498.04 Q 1140.13 483.65 1188.4 498.2 Q 1244.62 479.2 1300.85 500.47 L 1220 544 Z" fill="#31513E" opacity="0.9"/><rect x="0" y="490.5" width="1200" height="450" fill="url(#lawnx)"/><rect x="0" y="306" width="1200" height="46" fill="#A5713F"/><rect x="0" y="354.67" width="1200" height="46" fill="#C08A57"/><rect x="0" y="403.33" width="1200" height="46" fill="#A5713F"/><rect x="0" y="452" width="1200" height="46" fill="#C08A57"/><rect x="0" y="500.67" width="1200" height="46" fill="#A5713F"/><rect x="0" y="549.33" width="1200" height="46" fill="#C08A57"/><rect x="0" y="598" width="1200" height="46" fill="#A5713F"/><rect x="0" y="646.67" width="1200" height="46" fill="#C08A57"/><rect x="0" y="695.33" width="1200" height="46" fill="#A5713F"/><rect x="48" y="290" width="14" height="466" fill="#6F4826"/><rect x="318" y="290" width="14" height="466" fill="#6F4826"/><rect x="588" y="290" width="14" height="466" fill="#6F4826"/><rect x="858" y="290" width="14" height="466" fill="#6F4826"/><rect x="1128" y="290" width="14" height="466" fill="#6F4826"/><path d="M0 900 L0 810 Q 600 756 1200 810 L1200 900 Z" fill="#3E5C33" opacity=".9"/><rect width="1200" height="900" fill="url(#warm)" style="mix-blend-mode:soft-light"/><rect width="1200" height="900" fill="url(#vig)"/><rect width="1200" height="900" filter="url(#grain)" opacity="0.09" style="mix-blend-mode:overlay"/>
+</svg>
